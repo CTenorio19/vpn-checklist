@@ -3,7 +3,6 @@
 ## How AI Was Used
 - Cross-checked modern crypto recommendations (AES-256-GCM, SHA-256, DH14+, TLS 1.2/1.3).
 - Drafted and iterated the README for clear **business value** messaging and rubric alignment.
-- Produced annotated starter configs for OpenVPN and IKEv2/IPsec, then simplified for clarity.
 - Converted narrative content into checklist-style Markdown with acceptance criteria.
 
 ## What Worked Well
