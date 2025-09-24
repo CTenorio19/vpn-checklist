@@ -5,9 +5,9 @@ A portfolio-ready artifact for the **Network Administrator Track**. This reposit
 
 
 ## 📌 Business Value 
-- **Security**: Reduces risk of credential theft, ransomware, and data exfiltration by enforcing modern crypto, MFA, and least privilege.
+- **Security**: Reduces risk of credential theft, ransomware, and data exploitation by enforcing modern crypto, MFA, and least privilege.
 - **Efficiency**: Standardizes deployment so IT teams avoid rework and misconfiguration; accelerates audits and onboarding.
-- **Usability**: Clear, step-by-step checklist + examples that non-experts can follow safely.
+- **Usability**: Clear, step-by-step checklist.
 
 
 ## 📂 What’s in this repo
@@ -23,7 +23,7 @@ A portfolio-ready artifact for the **Network Administrator Track**. This reposit
 > ❗ Always test configs in a lab/staging environment before production.
 
 
-## 🔮 Future enhancements (ideas to showcase growth)
+## 🔮 Future enhancements
 - Add OS-hardening checks (CIS Benchmarks) and posture validation (NAC/MDM).
 - Include scripts to audit live configs and export a compliance report (JSON/Markdown).
 - Provide Terraform/Ansible snippets for reproducible infrastructure.

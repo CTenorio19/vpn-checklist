@@ -1,22 +1,18 @@
-# Reflection on AI Use (Development & Lessons Learned)
+# Reflection on AI Use 
 
 ## How AI Was Used
-- Cross-checked modern crypto recommendations (AES-256-GCM, SHA-256, DH14+, TLS 1.2/1.3).
-- Drafted and iterated the README for clear **business value** messaging and rubric alignment.
-- Converted narrative content into checklist-style Markdown with acceptance criteria.
+- After I built the initial draft, I used AI to review the checklist against the grading rubric and professional expectations.
+- AI helped make the README.md more professional and portfolio-ready through revising and editing.
+- AI made potential enhancements for the checklist that can be used in for the future.
 
 ## What Worked Well
-- **Speed**: AI accelerated first-draft creation of complex security documentation.
-- **Coverage**: Helped ensure all major domains (auth, crypto, logging, segmentation, HA, posture).
-- **Polish**: Improved portfolio readability and professional tone for GitHub.
+- AI was very fast and showed me where my original checklist was incomplete or less detailed.
+- AI was able to restructure my checklist and improve the readability and make it more professional to have the checklist apply to a real-world application rather than just my Software Systems Development course.
 
 ## What Needed Human Judgment
-- Removing deprecated/weak protocols (PPTP, L2TP without IPsec, 3DES/RC4, MD5/SHA1).
-- Choosing defaults that balance security with compatibility (e.g., GCM vs CBC, lifetimes).
-- Making the checklist concise and operational (avoid vendor-specific noise).
+- Verification of all the technical details to be certain there were no outdated or weak protocols that were suggested.
+- I chose which of AI’s changes to keep, and some were helpful, while others I simplified to match the Network Administrator track.
 
 ## Lessons Learned
-- AI is excellent for drafting and organizing, but **security accuracy requires validation**.
-- Checklists with **acceptance checks** make adoption in real teams much easier.
-- Documentation quality (README, structure, license) materially affects employability.
-
+- Starting with my own work and using AI as an overview rather than a guide, the finalized checklist shows both my knowledge and my ability to leverage modern tools effectively.
+- AI was able to provide me with the perfect insight on how to format checkboxes within the checklist section so that it is rendered properly on github.

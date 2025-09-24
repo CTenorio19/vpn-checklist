@@ -1,6 +1,6 @@
 # ✅ VPN Configuration Checklist (Network Administrator Best Practices)
 
-> Use this checklist as a secure baseline for **remote-access** and **site-to-site** VPNs. Tailor to your org's policy.
+> Use this checklist as a secure baseline for **remote-access** and **site-to-site** VPNs.
 
 
 ## 1) Planning & Requirements
