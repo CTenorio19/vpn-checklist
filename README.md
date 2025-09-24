@@ -8,7 +8,6 @@ A portfolio-ready artifact for the **Network Administrator Track**. This reposit
 - **Security**: Reduces risk of credential theft, ransomware, and data exfiltration by enforcing modern crypto, MFA, and least privilege.
 - **Efficiency**: Standardizes deployment so IT teams avoid rework and misconfiguration; accelerates audits and onboarding.
 - **Usability**: Clear, step-by-step checklist + examples that non-experts can follow safely.
-- **Portfolio-Ready**: Demonstrates security hardening, documentation quality, and professional GitHub presentation.
 
 
 ## 📂 What’s in this repo
@@ -23,15 +22,6 @@ A portfolio-ready artifact for the **Network Administrator Track**. This reposit
 
 > ❗ Always test configs in a lab/staging environment before production.
 
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: VPN configuration checklist with best practices"
-git branch -M main
-git remote add origin https://github.com/CTenorio19/vpn-checklist.git
-git push -u origin main
-```
 
 ## 🔮 Future enhancements (ideas to showcase growth)
 - Add OS-hardening checks (CIS Benchmarks) and posture validation (NAC/MDM).
